@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ora d'Oro — Restoranti i Artit Kulinar</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Josefin+Sans:wght@200;300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-line">Ora</span>
+        <span class="logo-accent">d'Oro</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Hap menunë">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero"        class="nav-link">Kryefaqja</a></li>
+        <li><a href="#about"       class="nav-link">Rreth Nesh</a></li>
+        <li><a href="#menu"        class="nav-link">Menuja</a></li>
+        <li><a href="#gallery"     class="nav-link">Galeria</a></li>
+        <li><a href="#contact"     class="nav-link">Kontakt</a></li>
+        <li><a href="#reservation" class="nav-link nav-cta">Rezervo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO — luxury restaurant bar / dining room, warm amber light ═══ -->
+  <!-- Pexels 260922 — "Empty Bar Filled With Lights" — elegant dark restaurant interior -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img
+        src="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?auto=compress&cs=tinysrgb&w=1800"
+        alt="Restoranti Ora d'Oro"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up delay-1">— Restoranti i Artit Kulinar —</p>
+      <h1 class="hero-title reveal-up delay-2">
+        <span class="title-line">Ora</span>
+        <em class="title-italic">d'Oro</em>
+      </h1>
+      <p class="hero-tagline reveal-up delay-3">
+        Ku çdo vaktin bëhet kujtime,<br>dhe çdo shije tregon një histori.
+      </p>
+      <div class="hero-actions reveal-up delay-4">
+        <button class="btn btn-primary" onclick="openModal()">Rezervo Tani</button>
+        <a href="#menu" class="btn btn-ghost">Shiko Menunë</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Zbulo</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ SIGNATURE DISHES ═══ -->
+  <section id="dishes" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Pjatat Tona</p>
+        <h2 class="section-title">Kryeveprat Kulinarë</h2>
+        <p class="section-sub">Çdo pjatë është një simfoni shijesh, e krijuar me durim dhe pasion të pafund.</p>
+      </div>
+      <div class="dishes-grid">
+
+        <!-- Seafood salad — Pexels 566566 shrimp salad on plate -->
+        <article class="dish-card reveal-up delay-1">
+          <div class="dish-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/566566/pexels-photo-566566.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Sallatë Detare me Trufe" loading="lazy"
+            />
+            <div class="dish-tag">Pararendëse</div>
+          </div>
+          <div class="dish-info">
+            <h3>Sallatë Detare me Trufe</h3>
+            <p>Karkaleca të freskëta deti, avokado krem, trufe të zeza dhe vaj ulliri i artë.</p>
+            <span class="dish-price">2 800 lek</span>
+          </div>
+        </article>
+
+        <!-- Wagyu steak — Pexels 1639561 gourmet steak on dark plate with microgreens -->
+        <article class="dish-card reveal-up delay-2">
+          <div class="dish-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/1639561/pexels-photo-1639561.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Fileto Viçi Wagyu" loading="lazy"
+            />
+            <div class="dish-tag">Pjatë Kryesore</div>
+          </div>
+          <div class="dish-info">
+            <h3>Fileto Viçi Wagyu</h3>
+            <p>Mish Wagyu i pjekur me art, me salcë veri të kuq dhe perime stinore të gatuara në furrë me guri.</p>
+            <span class="dish-price">6 500 lek</span>
+          </div>
+        </article>
+
+        <!-- Lobster — Pexels 3763847 cooked lobster on white plate -->
+        <article class="dish-card reveal-up delay-3">
+          <div class="dish-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/3763847/pexels-photo-3763847.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Homarin Termidor" loading="lazy"
+            />
+            <div class="dish-tag">Pjatë Kryesore</div>
+          </div>
+          <div class="dish-info">
+            <h3>Homarin Termidor</h3>
+            <p>Homarin i freskët Adriatik, i pjekur me gjalpë trufeje, herba aromatike dhe verë të bardhë.</p>
+            <span class="dish-price">8 200 lek</span>
+          </div>
+        </article>
+
+        <!-- Chocolate dessert — Pexels 2144112 dark chocolate cake dessert -->
+        <article class="dish-card reveal-up delay-2">
+          <div class="dish-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/2144112/pexels-photo-2144112.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Sferat e Çokollatës" loading="lazy"
+            />
+            <div class="dish-tag">Ëmbëlsirë</div>
+          </div>
+          <div class="dish-info">
+            <h3>Sferat e Çokollatës</h3>
+            <p>Çokollatë e zezë 72%, karamel i kripur, gjethe ari dhe akullore vanilje Madagaskar.</p>
+            <span class="dish-price">1 900 lek</span>
+          </div>
+        </article>
+
+        <!-- Sushi — Pexels 842571 sushi platter Japanese fine dining -->
+        <article class="dish-card reveal-up delay-3">
+          <div class="dish-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/842571/pexels-photo-842571.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Sushi Fusion Adriatik" loading="lazy"
+            />
+            <div class="dish-tag">Fusion</div>
+          </div>
+          <div class="dish-info">
+            <h3>Sushi Fusion Adriatik</h3>
+            <p>Peshk ton i freskët, ikra të zeza, wasabi i butë dhe salcë soje e tymosur.</p>
+            <span class="dish-price">4 100 lek</span>
+          </div>
+        </article>
+
+        <!-- Asian braised pork — Pexels 699953 Asian noodle bowl restaurant -->
+        <article class="dish-card reveal-up delay-4">
+          <div class="dish-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/699953/pexels-photo-699953.jpeg?auto=compress&cs=tinysrgb&w=800"
+              alt="Barangu me Pikante Aziatik" loading="lazy"
+            />
+            <div class="dish-tag">Rekomandim i Shef</div>
+          </div>
+          <div class="dish-info">
+            <h3>Barangu me Pikante Aziatik</h3>
+            <p>Mish i butë i marinuar 48 orë, me salcë kimchi, xhenxhefil të freskët dhe oriz jasmine.</p>
+            <span class="dish-price">3 700 lek</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="section section-dark">
+    <div class="about-grid container">
+      <div class="about-images reveal-left">
+        <!-- Open kitchen — Pexels 2696064 chefs working in professional kitchen -->
+        <div class="about-img-main">
+          <img
+            src="https://images.pexels.com/photos/2696064/pexels-photo-2696064.jpeg?auto=compress&cs=tinysrgb&w=900"
+            alt="Kuzhinë e Hapur" loading="lazy"
+          />
+        </div>
+        <!-- Chef plating — Pexels 3184183 chef carefully plating a dish -->
+        <div class="about-img-secondary">
+          <img
+            src="https://images.pexels.com/photos/3184183/pexels-photo-3184183.jpeg?auto=compress&cs=tinysrgb&w=600"
+            alt="Shef Kryesor" loading="lazy"
+          />
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">12</span>
+          <span class="badge-label">Vjet Ekselencë</span>
+        </div>
+      </div>
+      <div class="about-content reveal-right">
+        <p class="section-eyebrow">Historia Jonë</p>
+        <h2 class="section-title">Lindur nga Pasioni,<br>Rritur nga Tradita</h2>
+        <p class="about-text">Ora d'Oro u hap në vitin 2012 me një ëndërr të thjeshtë: të sjellë artit kulinar në nivelin e tij më të lartë, duke ruajtur njëkohësisht shpirtin e ngrohtë shqiptar. Çdo enë, çdo shije, çdo moment i kaluar këtu është menduar me kujdes të skajshëm.</p>
+        <p class="about-text">Shef-kuzhinieri ynë, me trajnim nga Lyon, Tokio dhe Kopenhagen, ndërthur teknikat e avancuara të kuzhinës moderne me prodhimet e freskëta vendase. Rezultati — është magjia që gjen në çdo kafshatë.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">40+</span><span class="stat-label">Pjata Sezonale</span></div>
+          <div class="stat"><span class="stat-num">3</span><span class="stat-label">Çmime Ndërkombëtare</span></div>
+          <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Klientë të Kënaqur</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE — moody restaurant atmosphere ═══ -->
+  <!-- Pexels 776538 — warm restaurant interior with hanging lamps -->
+  <section id="experience" class="section">
+    <div class="exp-hero-img">
+      <img
+        src="https://images.pexels.com/photos/776538/pexels-photo-776538.jpeg?auto=compress&cs=tinysrgb&w=1800"
+        alt="Atmosfera e Restorantit" loading="lazy"
+      />
+      <div class="exp-overlay"></div>
+      <div class="exp-headline reveal-up">
+        <h2>Një Eksperiencë<br><em>Jashtë të Zakonshmes</em></h2>
+      </div>
+    </div>
+    <div class="container">
+      <div class="exp-features">
+        <div class="exp-card reveal-up delay-1">
+          <div class="exp-icon">✦</div>
+          <h3>Atmosferë Unike</h3>
+          <p>Ndriçim i ngrohtë, muzikë jazz e butë dhe dekor i menduar deri në detajin e fundit. Hyjni dhe lini botën jashtë.</p>
+        </div>
+        <div class="exp-card reveal-up delay-2">
+          <div class="exp-icon">✦</div>
+          <h3>Shërbim i Personalizuar</h3>
+          <p>Ekipi ynë i shërbimit është trajnuar për të kuptuar çdo nevojë të mysafirit — pa patur nevojë t'i thoni dy herë.</p>
+        </div>
+        <div class="exp-card reveal-up delay-3">
+          <div class="exp-icon">✦</div>
+          <h3>Filozofia e Shef</h3>
+          <p>Asgjë nuk vjen nga fabrika. Çdo gjë piqet, zbardhëlohet ose marinohet brenda kuzhinës sonë çdo ditë.</p>
+        </div>
+        <div class="exp-card reveal-up delay-4">
+          <div class="exp-icon">✦</div>
+          <h3>Dizajn i Brendshëm</h3>
+          <p>Materiale natyrore, guri, druri dhe metali i bronzuar krijojnë një ambient që ndihet si shtëpi e artit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MENU ═══ -->
+  <section id="menu" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Oferta Jonë</p>
+        <h2 class="section-title">Menuja e Sezonit</h2>
+        <p class="section-sub">Të gjitha pjatat përgatiten me produkte të freskëta vendase dhe importuese të zgjedhura me dorë.</p>
+      </div>
+      <div class="menu-tabs reveal-up">
+        <button class="tab-btn active" data-tab="pararendese">Pararendëse</button>
+        <button class="tab-btn" data-tab="kryesore">Pjata Kryesore</button>
+        <button class="tab-btn" data-tab="embelsira">Ëmbëlsira</button>
+        <button class="tab-btn" data-tab="vere">Verë &amp; Kokteje</button>
+      </div>
+      <div class="menu-panels">
+
+        <!-- PARARENDËSE -->
+        <div class="menu-panel active" id="pararendese">
+          <div class="menu-items">
+            <div class="menu-item reveal-up delay-1">
+              <div class="menu-item-img">
+                <!-- Pexels 1640777 — elegant green salad on white plate -->
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Sallatë Cezar me Homarin</h4><span class="mi-price">2 100 L</span></div>
+                <p>Sallatë e freskët romaine, salcë Cezar klasike, karkalec deti dhe parmixhano të rregulluar me dorë.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-2">
+              <div class="menu-item-img">
+                <!-- Pexels 675951 — gourmet tartare / beef appetizer close-up -->
+                <img src="https://images.pexels.com/photos/675951/pexels-photo-675951.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Tartare Viçi me Trufe</h4><span class="mi-price">2 800 L</span></div>
+                <p>Mish viçi i grirë imët, me vezë thëllëze, mustardë Dijon, kapari dhe trufe të zeza Perigord.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-3">
+              <div class="menu-item-img">
+                <!-- Pexels 1731535 — cream soup in bowl, warm -->
+                <img src="https://images.pexels.com/photos/1731535/pexels-photo-1731535.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Supa Kremi me Pumpkin</h4><span class="mi-price">1 400 L</span></div>
+                <p>Krem i butë pumpkin me xhenxhefil, vaj trufeje dhe krokantë fiston.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KRYESORE -->
+        <div class="menu-panel" id="kryesore">
+          <div class="menu-items">
+            <div class="menu-item reveal-up delay-1">
+              <div class="menu-item-img">
+                <!-- Pexels 1639558 — wagyu steak sliced on dark plate -->
+                <img src="https://images.pexels.com/photos/1639558/pexels-photo-1639558.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Fileto Sirloin Wagyu</h4><span class="mi-price">6 500 L</span></div>
+                <p>Mish Wagyu grade A5, i pjekur me gjalpë trufe, me pure trufeje dhe asparago të karamelizuar.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-2">
+              <div class="menu-item-img">
+                <!-- Pexels 3655916 — grilled fish with vegetables fine dining -->
+                <img src="https://images.pexels.com/photos/3655916/pexels-photo-3655916.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Branzino i Pjekur</h4><span class="mi-price">3 900 L</span></div>
+                <p>Levrek Adriatik i pjekur tëri, me limón Meyer, kapura kapar dhe emulsion ulliri.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-3">
+              <div class="menu-item-img">
+                <!-- Pexels 323682 — rack of lamb fine dining restaurant -->
+                <img src="https://images.pexels.com/photos/323682/pexels-photo-323682.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Rack Qengji Aromatik</h4><span class="mi-price">5 200 L</span></div>
+                <p>Qengji i pastër malor, me kore barishtesh, salcë veri të kuq të plakur dhe pure fasule.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ËMBËLSIRA -->
+        <div class="menu-panel" id="embelsira">
+          <div class="menu-items">
+            <div class="menu-item reveal-up delay-1">
+              <div class="menu-item-img">
+                <!-- Pexels 1126359 — tiramisu Italian dessert close-up -->
+                <img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Tiramisu i Artë</h4><span class="mi-price">1 600 L</span></div>
+                <p>Tiramisu klasike e ripërtërirë me kafe Arabica, gjethe ari dhe savoiardi handmade.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-2">
+              <div class="menu-item-img">
+                <!-- Pexels 2144112 — chocolate molten lava cake dessert -->
+                <img src="https://images.pexels.com/photos/2144112/pexels-photo-2144112.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Lava Cake Çokollatë</h4><span class="mi-price">1 800 L</span></div>
+                <p>Tortë e nxehtë me qendër të shkrirë, çokollatë Valrhona 72% dhe akullore kremi.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-3">
+              <div class="menu-item-img">
+                <!-- Pexels 1099680 — panna cotta elegant dessert with berries -->
+                <img src="https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Panna Cotta Vanilje</h4><span class="mi-price">1 400 L</span></div>
+                <p>Krem i butë vanilje Madagaskar, me coulis luleshtrydhe dhe krokantë pistache.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VERË & KOKTEJE -->
+        <div class="menu-panel" id="vere">
+          <div class="menu-items">
+            <div class="menu-item reveal-up delay-1">
+              <div class="menu-item-img">
+                <!-- Pexels 2702805 — red wine glass elegant restaurant -->
+                <img src="https://images.pexels.com/photos/2702805/pexels-photo-2702805.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Château Margaux 2018</h4><span class="mi-price">28 000 L</span></div>
+                <p>Verë e kuqe bordeaux e shquar, me nota kumbull, dëllinjë dhe lëkure lisi. Koleksion i kufizuar.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-2">
+              <div class="menu-item-img">
+                <!-- Pexels 1283219 — whisky cocktail glass with ice, bar -->
+                <img src="https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Koktej Signature "Ora d'Oro"</h4><span class="mi-price">1 900 L</span></div>
+                <p>Whisky single malt, vermouth i thatë, angostura bitters, lëkurë portokal dhe mjaltë i artë.</p>
+              </div>
+            </div>
+            <div class="menu-item reveal-up delay-3">
+              <div class="menu-item-img">
+                <!-- Pexels 1579254 — colorful spritz cocktail with orange -->
+                <img src="https://images.pexels.com/photos/1579254/pexels-photo-1579254.jpeg?auto=compress&cs=tinysrgb&w=400" alt="" loading="lazy"/>
+              </div>
+              <div class="menu-item-info">
+                <div class="mi-header"><h4>Spritz i Artë</h4><span class="mi-price">1 200 L</span></div>
+                <p>Prosecco DOC, Aperol, lëng mandarine të freskët dhe pak trëndafil. I lehtë dhe i hareshëm.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="menu-cta reveal-up">
+        <p>Dëshironi të shihni menunë e plotë?</p>
+        <button class="btn btn-outline" onclick="openModal()">Rezervo &amp; Zbulo Menunë</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ GALLERY ═══ -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Momentet Tona</p>
+        <h2 class="section-title">Galeria e Artit</h2>
+        <p class="section-sub">Çdo imazh tregon një histori — të shijeve, ngjyrave dhe emocioneve unike.</p>
+      </div>
+    </div>
+    <div class="gallery-masonry">
+
+      <!-- Pexels 260922 — dark luxury restaurant bar interior, tall -->
+      <div class="gallery-item gi-tall reveal-fade delay-1">
+        <img src="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Salla Kryesore" loading="lazy"/>
+        <div class="gallery-overlay"><span>Salla Kryesore</span></div>
+      </div>
+
+      <!-- Pexels 1639561 — gourmet steak fine dining plate -->
+      <div class="gallery-item reveal-fade delay-2">
+        <img src="https://images.pexels.com/photos/1639561/pexels-photo-1639561.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Pjata e Sezonit" loading="lazy"/>
+        <div class="gallery-overlay"><span>Pjata e Sezonit</span></div>
+      </div>
+
+      <!-- Pexels 769289 — steak with vegetables dark background -->
+      <div class="gallery-item reveal-fade delay-3">
+        <img src="https://images.pexels.com/photos/769289/pexels-photo-769289.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Wagyu e Grilluar" loading="lazy"/>
+        <div class="gallery-overlay"><span>Wagyu e Grilluar</span></div>
+      </div>
+
+      <!-- Pexels 2183027 — elegant bar with bottles and cocktails, wide -->
+      <div class="gallery-item gi-wide reveal-fade delay-1">
+        <img src="https://images.pexels.com/photos/2183027/pexels-photo-2183027.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Bari i Koktejeve" loading="lazy"/>
+        <div class="gallery-overlay"><span>Bari i Koktejeve</span></div>
+      </div>
+
+      <!-- Pexels 3184183 — chef carefully plating a dish, tall -->
+      <div class="gallery-item gi-tall reveal-fade delay-4">
+        <img src="https://images.pexels.com/photos/3184183/pexels-photo-3184183.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Kuzhinieri Kryesor" loading="lazy"/>
+        <div class="gallery-overlay"><span>Kuzhinieri Kryesor</span></div>
+      </div>
+
+      <!-- Pexels 1283219 — whisky cocktail glass close-up -->
+      <div class="gallery-item reveal-fade delay-2">
+        <img src="https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Koktejet Signature" loading="lazy"/>
+        <div class="gallery-overlay"><span>Koktejet Signature</span></div>
+      </div>
+
+      <!-- Pexels 2144112 — chocolate dessert elegant dark -->
+      <div class="gallery-item reveal-fade delay-3">
+        <img src="https://images.pexels.com/photos/2144112/pexels-photo-2144112.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Ëmbëlsira Artizanale" loading="lazy"/>
+        <div class="gallery-overlay"><span>Ëmbëlsira Artizanale</span></div>
+      </div>
+
+      <!-- Pexels 2696064 — professional chefs in open kitchen -->
+      <div class="gallery-item reveal-fade delay-2">
+        <img src="https://images.pexels.com/photos/2696064/pexels-photo-2696064.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Kuzhinë e Hapur" loading="lazy"/>
+        <div class="gallery-overlay"><span>Kuzhinë e Hapur</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section id="testimonials" class="section section-dark">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-eyebrow">Çfarë Thonë</p>
+        <h2 class="section-title">Zërat e Mysafirëve Tanë</h2>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <blockquote>"Ora d'Oro nuk është thjesht një restorant — është një udhëtim shijesh që nuk harrohet lehtë. Kisha darkuar në restorante Michelin në Paris dhe Milano, por kjo eksperiencë ishte krejtësisht unike."</blockquote>
+            <div class="t-author">
+              <!-- Pexels 774909 — woman portrait smiling -->
+              <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Elona M." />
+              <div><strong>Elona Malaj</strong><span>Tiranë, Shqipëri</span></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <blockquote>"Darkuam për ditëlindjen time dhe ekipi na bëri të ndiheshim si mbretëresha. Fileto Wagyu ishte kryevepër absolute — kremi i butë, shija e pasur, ekuilibri i përsosur. Do të kthehem patjetër."</blockquote>
+            <div class="t-author">
+              <!-- Pexels 220453 — man portrait smiling -->
+              <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Arben K." />
+              <div><strong>Arben Koci</strong><span>Durrës, Shqipëri</span></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <blockquote>"Si kritike gastronomike, kam darkuar shumë — por Ora d'Oro ka diçka të veçantë: autenticiteti i shijeve kombinohet me sofistikimin modern në një mënyrë jashtëzakonisht të harmonishme."</blockquote>
+            <div class="t-author">
+              <!-- Pexels 1239291 — woman portrait professional -->
+              <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Mirela B." />
+              <div><strong>Mirela Basha</strong><span>Kritike Gastronomike</span></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="t-stars">★★★★★</div>
+            <blockquote>"Ambienti, muzika, ndriçimi dhe mbi të gjitha shija — gjithçka ishte e menduar deri në detajin e fundit. Homarin Termidor do ta mbaj në mendje gjatë gjithë jetës."</blockquote>
+            <div class="t-author">
+              <!-- Pexels 1222271 — man portrait casual -->
+              <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop" alt="Genti P." />
+              <div><strong>Genti Prifti</strong><span>Shkodër, Shqipëri</span></div>
+            </div>
+          </div>
+
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Prapa">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Përpara">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RESERVATION CTA — Pexels 3465604 elegant restaurant interior at night ═══ -->
+  <section id="reservation" class="section reservation-section">
+    <div class="reservation-bg">
+      <img
+        src="https://images.pexels.com/photos/3465604/pexels-photo-3465604.jpeg?auto=compress&cs=tinysrgb&w=1800"
+        alt="Tavolina Elegante" loading="lazy"
+      />
+      <div class="reservation-overlay"></div>
+    </div>
+    <div class="container reservation-content reveal-up">
+      <p class="section-eyebrow">Rezervoni Sot</p>
+      <h2 class="reservation-title">Një Mbrëmje e Paharrueshme<br><em>Ju Pret</em></h2>
+      <p class="reservation-sub">Rezervoni tavolinën tuaj dhe lëreni ekipin tonë të kujdeset për çdo detaj. Emocionet fillojnë nga rezervimi i parë.</p>
+      <button class="btn btn-primary btn-large" onclick="openModal()">Rezervo Tani</button>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer id="contact">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Ora <em>d'Oro</em></div>
+          <p class="footer-tagline">Ku arti dhe shija takohen në çdo darkë.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="TripAdvisor" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigimi</h4>
+          <ul>
+            <li><a href="#hero">Kryefaqja</a></li>
+            <li><a href="#about">Rreth Nesh</a></li>
+            <li><a href="#menu">Menuja</a></li>
+            <li><a href="#gallery">Galeria</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Na Gjeni</h4>
+          <ul class="footer-info">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Rruga e Dëshmorëve 45, Tiranë
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.27 1h3a2 2 0 0 1 2 1.72c.1.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.6 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +355 69 XXX XXXX
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              info@oradoro.al
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Orari</h4>
+          <ul class="footer-hours">
+            <li><span>E Hënë — E Premte</span><span>12:00 – 23:30</span></li>
+            <li><span>E Shtunë</span><span>13:00 – 24:00</span></li>
+            <li><span>E Diel</span><span>12:00 – 22:00</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 Ora d'Oro. Të gjitha të drejtat e rezervuara. | <span class="demo-note">Template Demonstrues — i Krijuar me Dashuri</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ MODAL ═══ -->
+  <div id="modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Mbyll">&times;</button>
+      <div class="modal-icon">✦</div>
+      <h3 id="modal-title" class="modal-title">Template Demonstrues</h3>
+      <p class="modal-text">Ky është një template demonstrues i krijuar për prezantim profesional.</p>
+      <p class="modal-text">Integrimi i rezervimeve në kohë reale (si OpenTable, TheFork ose sistem i personalizuar) mund të shtohet lehtësisht për klientin final.</p>
+      <div class="modal-features">
+        <div class="modal-feature">✓ Sistemi i rezervimeve online</div>
+        <div class="modal-feature">✓ Konfirmimi automatik me email</div>
+        <div class="modal-feature">✓ Menaxhimi i tavolinave</div>
+      </div>
+      <button class="btn btn-primary" onclick="closeModal()">Kuptova, Faleminderit</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
